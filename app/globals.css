@@ -133,3 +133,11 @@ body,button,input,select,textarea{font-family:Pretendard,"Pretendard Variable","
 @media(max-width:900px){.agent-list-toggle{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;padding:13px;border:1px solid #dbe5f3;background:white;border-radius:10px;text-align:left;font-size:13px;overflow-wrap:anywhere}.review-list{display:none;max-height:none}.review-list.agent-list-open{display:block}.review-layout{grid-template-columns:minmax(0,1fr)}.review-thread{min-height:260px;max-height:50dvh}.agent-examples{padding:12px}.agent-voice{padding-inline:12px}.agent-job-status{padding:12px}.agent-publish-option{padding-inline:12px}.agent-search{font-size:16px}.agent-history>div,.agent-compare{grid-template-columns:minmax(0,1fr)}.review-intro h2{font-size:20px}.review-intro p{font-size:13px}.agent-example-tabs button,.agent-example-options button{min-height:40px}.review-start button{width:100%}.agent-preview-dialog{padding:20px}}
 
 .pending-publish{display:inline-flex;align-items:center;background:#fff4dd;color:#94600d;border:1px solid #f3dba4;padding:4px 9px;border-radius:99px;font-size:12px;font-weight:700}.save-draft-project{background:#edf3ff!important;color:#315faf!important;border:1px solid #cad9f1!important}.project-actions button.view-public{border:1px solid #dae4f3;background:#f4f8ff;color:#315faf;border-radius:8px;padding:7px 10px;font-size:12px;cursor:pointer}.project-actions button:disabled{opacity:.5;cursor:wait}
+
+/* Mobile workspace and long content safeguards. */
+@media(max-width:760px){
+ .sidebar{overflow-y:auto;overscroll-behavior:contain}
+ .sidebar .side-bottom{flex-shrink:0}
+ .workspace,.preview-panel,.studio-grid{min-width:0}
+ .project-actions{flex-wrap:wrap}
+}

@@ -399,7 +399,7 @@
  .editorial-breadcrumb{padding:19px 16px 14px}
  .editorial-reading-grid{padding:0 11px 42px}
  .public-article--premium .editorial-reading-article{padding:27px 18px;border-radius:12px}
- .public-article--premium .editorial-reading-article>h1{font-size:16px!important}
+ .public-article--premium .editorial-reading-article>h1{font-size:18px!important;white-space:normal;overflow:visible;text-overflow:clip;text-wrap:wrap;overflow-wrap:anywhere}
  .editorial-byline{font-size:10px;gap:6px 9px}
  .editorial-abstract{padding:21px 17px}
  .editorial-inline-toc{padding:21px 17px}
